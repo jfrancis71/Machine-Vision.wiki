@@ -26,6 +26,7 @@ the ImageNet database for example. However, the codebase is very small, most of 
 ## Functionality
 
 (*Layer Types
+
 FullyConnected1DTo1D - Vector of weights required for each neurone in subsequent layer
 
 Convolve2D - Convolves single 2D array to create single 2D array
