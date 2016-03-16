@@ -1,14 +1,16 @@
-Demonstration and installation instructions for Neural Network Face Recognition:
+## Demonstration and installation instructions for Neural Network Face Recognition:
 
 1. Pull the machine vision repository from github.
 
 2. You need to setup Mathematica so it knows where to find the Neural Network Mathematica files:
       On my system I altered file: "C:\\Users\\Julian\\AppData\\Roaming\\Mathematica\\Kernel\\init.m"
       and added the following lines:
+
             (*
                Neural Network additions
             *)
             $Path=AppendTo[$Path,"C:\\users\\julian\\My Documents\\github\\Machine-Vision"];
+
             $NNModelDir="C:\\Users\\Julian\\Google Drive\\Personal\\Computer Science\\WebMonitor\\";
 
       The first line adds to the search path so Mathematica knows where to find the packages. You should alter this to
@@ -33,7 +35,7 @@ Demonstration and installation instructions for Neural Network Face Recognition:
 
 5. Give it a whirl:
 
-   You can try this photo:
+   You can try this photo (or try one of your own!):
       https://drive.google.com/file/d/0Bzhe0pgVZtNUZUNZbXp6RlJFajA/view?usp=sharing
 
-![](https://drive.google.com/file/d/0Bzhe0pgVZtNUeWxISmdmRjF2Tms/view?usp=sharing)
+![](https://13637330-a-62cb3a1a-s-sites.googlegroups.com/site/julianwfrancis/dummy/Demo.png?attachauth=ANoY7cpDX_yJ2eVltJhdxOLrdRjJE9_-D_2qosmC9_a_X94X2VYFGAR3ShEG6WKEczaLUoZEHlGPkkUE8VAFHx74bRu-zJ8RfjeqB6zqqT9X_HWjy1VlIjZtQhQywQnkHuvfFqNOPUmBsBkAPRvMOiL4F3Nv3DzSCH5ieNziH_4WaigZ21Y_5-12yKS9ozEQdc2-Fsmy-327atv5jmHQ5w0y9w9FIVwCQw%3D%3D&attredirects=0)
