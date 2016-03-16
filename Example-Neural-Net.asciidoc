@@ -1,0 +1,13 @@
++++++++CIFARNet5={
+
+   PadFilterBank[2],ConvolveFilterBankToFilterBankInit[3,32,5],Tanh,
+   MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
+   PadFilterBank[2],ConvolveFilterBankToFilterBankInit[32,32,5],Tanh,
+   MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
+   PadFilterBank[2],ConvolveFilterBankToFilterBankInit[32,64,5],Tanh,
+   MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
+   Adaptor3DTo1D[64,4,4],
+   FullyConnected1DTo1DInit[64*4*4,10],
+   Softmax
+
+};+++++++
