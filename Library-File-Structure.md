@@ -25,4 +25,4 @@ PGM
    Various object recognition algorithms based on Bayesian graphical models. This code is largely superseded by the neural network code which empirically provides superior performance.
 
 Legology
-   Contains files to support controlling the Lego EV3 robot.
+   Contains files to support controlling the Lego EV3 robot. There is a dependency in the self drive code on NeuralNetwork.m file, which controls the direction of the robot.
